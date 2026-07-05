@@ -1,0 +1,6 @@
+C:\Users\Danny\Desktop\PRP\New folder\prp_gotov\ZaposleniOdsustvaCLR\ZaposleniOdsustvaCLR\bin\Release\ZaposleniOdsustvaCLR.dll
+C:\Users\Danny\Desktop\PRP\New folder\prp_gotov\ZaposleniOdsustvaCLR\ZaposleniOdsustvaCLR\bin\Release\ZaposleniOdsustvaCLR.pdb
+C:\Users\Danny\Desktop\PRP\New folder\prp_gotov\ZaposleniOdsustvaCLR\ZaposleniOdsustvaCLR\obj\Release\ZaposleniOdsustvaCLR.csproj.AssemblyReference.cache
+C:\Users\Danny\Desktop\PRP\New folder\prp_gotov\ZaposleniOdsustvaCLR\ZaposleniOdsustvaCLR\obj\Release\ZaposleniOdsustvaCLR.csproj.CoreCompileInputs.cache
+C:\Users\Danny\Desktop\PRP\New folder\prp_gotov\ZaposleniOdsustvaCLR\ZaposleniOdsustvaCLR\obj\Release\ZaposleniOdsustvaCLR.dll
+C:\Users\Danny\Desktop\PRP\New folder\prp_gotov\ZaposleniOdsustvaCLR\ZaposleniOdsustvaCLR\obj\Release\ZaposleniOdsustvaCLR.pdb
